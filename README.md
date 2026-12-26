@@ -1,4 +1,4 @@
-=# The Arachnium Charter
+# The Arachnium Charter
 *An Ethical and Intellectual Lodestone*
 
 **Arachnium Software LLC**  
